@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+
+message: >-
+  If you use the code or replication materials in this repository,
+  please cite this repository and the associated research paper.
+
+type: software
+
+title: "The Clash between Green Policies and Black Market: The Brazilian Gold's case - Replication Package"
+
+authors:
+  - family-names: Krieger
+    given-names: Marcelo
+    email: marcelo.krieger@fgv.edu.br
+    affiliation: Fundação Getulio Vargas (FGV)
+
+  - family-names: Caldieraro
+    given-names: Fabio
+    email: fabio.caldieraro@fgv.br
+    affiliation: Fundação Getulio Vargas (FGV)
+
+license: MIT
+
+keywords:
+  - research
+  - reproducibility
+  - replication
+  - environmental policy
+  - illegal gold mining
+  - Brazilian gold market
+  - international trade
+  - management research
